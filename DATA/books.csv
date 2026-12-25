@@ -1,0 +1,401 @@
+edition_count,first_publish_year,title,genre
+16,2001,The Blade Itself,fantasy
+27,2008,The Hero of Ages,fantasy
+17,2001,The Lies of Locke Lamora,fantasy
+23,2014,The Assassin’s Blade,fantasy
+51,1994,Wizard's First Rule,fantasy
+29,1994,Krew elfów,fantasy
+12,2018,The Poppy War,fantasy
+70,1990,The Eye of the World,fantasy
+31,1973,The Princess Bride,fantasy
+25,2001,The Alloy of Law,fantasy
+31,1994,Lord of Chaos,fantasy
+157,1977,The Silmarillion,fantasy
+473,1850,Phantastes,fantasy
+50,1992,Small Gods,fantasy
+30,2010,The Way of Kings,fantasy
+33,2005,Elantris,fantasy
+27,1991,Sojourn,fantasy
+22,1980,The Shadow of the Torturer,fantasy
+28,1999,Gardens of the Moon,fantasy
+27,1982,Pawn of Prophecy,fantasy
+24,1990,Exile,fantasy
+36,1992,The Shadow Rising,fantasy
+28,1992,Miecz przeznaczenia,fantasy
+20,1984,Enchanters' End Game (The Belgariad),fantasy
+9,2008,The Way of Shadows,fantasy
+15,1998,Ship of Magic,fantasy
+14,2023,Powerless,fantasy
+39,1993,The Fires of Heaven,fantasy
+11,2012,The Emperor's Soul,fantasy
+16,2009,Best served cold,fantasy
+13,2016,Arcanum Unbounded,fantasy
+20,2019,House of Earth and Blood,fantasy
+35,1993,Ostatnie Życzenie,fantasy
+48,1990,The Great Hunt (The Wheel of Time Book 2),fantasy
+40,1990,The Dark Tower,fantasy
+14,1983,On a pale horse,fantasy
+13,2025,Onyx Storm,fantasy
+18,2021,Once Upon a Broken Heart,fantasy
+34,1995,Assassin's Apprentice,fantasy
+52,1997,Wolves of the Calla,fantasy
+18,2021,Haunting Adeline,fantasy
+8,1973,The ones who walk away from Omelas,fantasy
+7,2022,Stellarlune,fantasy
+62,1980,Unfinished Tales of Númenor and Middle-earth,fantasy
+21,1988,The Crystal Shard,fantasy
+14,2023,Iron Flame,fantasy
+25,1977,A Spell for Chameleon,fantasy
+27,2016,The Girl Who Drank the Moon,fantasy
+61,1987,Mort,fantasy
+12,2022,The Ballad of Never After,fantasy
+37,2004,New Spring,fantasy
+46,1968,The Last Unicorn,fantasy
+37,1998,The City of Ember (The First Book of Ember),fantasy
+46,1996,Neverwhere,fantasy
+18,2018,The Cruel Prince,fantasy
+65,1959,The Eyes of the Dragon,fantasy
+34,2015,The Invisible Life of Addie LaRue,fantasy
+538,1909,The Road to Oz,fantasy
+45,1994,Interesting Times,fantasy
+47,1982,The Elfstones of Shannara,fantasy
+50,1988,Sourcery,fantasy
+19,2000,"Deadhouse Gates (The Malazan Book of the Fallen, Book 2)",fantasy
+55,1987,Equal Rites,fantasy
+7,2019,Gideon the Ninth,fantasy
+19,2021,A Court of Silver Flames,fantasy
+18,2012,Exile,fantasy
+32,1998,The Path of Daggers,fantasy
+107,1956,The Last Battle,fantasy
+20,2016,A Gathering of Shadows,fantasy
+60,1986,The Light Fantastic,fantasy
+483,1937,The Hobbit,fantasy
+23,1990,Homeland,fantasy
+25,1985,Dragons of Winter Night,fantasy
+57,1976,The Sword of Shannara,fantasy
+19,2005,Midnight,fantasy
+18,1997,Wieża jaskółki,fantasy
+15,2022,Babel,fantasy
+19,2008,Last Argument of Kings,fantasy
+22,2016,Nevernight,fantasy
+22,2000,Storm Front,fantasy
+47,1999,Song of Susannah,fantasy
+18,2017,Oathbringer,fantasy
+28,1995,Czas pogardy,fantasy
+14,2017,The City of Brass,fantasy
+49,1988,Wyrd Sisters,fantasy
+16,1979,The Source of Magic,fantasy
+76,1998,A Clash of Kings,fantasy
+41,1991,Witches Abroad,fantasy
+34,2011,The Wise Man’s Fear,fantasy
+78,1987,The Drawing of the Three,fantasy
+87,1968,A Wizard of Earthsea,fantasy
+11,2023,A Curse for True Love,fantasy
+51,1992,Lords and Ladies,fantasy
+12,2019,The Ten Thousand Doors of January,fantasy
+20,2019,The Starless Sea,fantasy
+7,1995,Belgarath the sorcerer,fantasy
+29,2014,Heir of Fire,fantasy
+10,2022,House of Sky and Breath,fantasy
+21,2015,Queen of Shadows,fantasy
+36,1995,Crossroads of Twilight,fantasy
+15,2019,Um casamento arranjado,romance
+20,2021,Twisted Love,romance
+11,2021,Twisted Games,romance
+5,2015,Married at first sight,romance
+16,2000,The Deal,romance
+7,2015,Corrupt,romance
+17,2016,Punk 57,romance
+3,2018,The Sweetest Oblivion,romance
+7,2022,Twisted Hate,romance
+7,2019,Heated Rivalry,romance
+6,2021,The Fine Print,romance
+26,2022,It Starts with Us,romance
+18,2021,Haunting Adeline,romance
+56,2012,It Ends With Us,romance
+1,2021,Before December,romance
+5,1988,Devil and the Deep Sea,romance
+3,1992,Breaking Point,romance
+13,2015,November 9,romance
+4,1986,A Man Possessed,romance
+7,2020,From Blood and Ash,romance
+15,2013,Hopeless,romance
+5,2015,Priest,romance
+3,1977,To Catch A Butterfly,romance
+9,2022,God of Malice,romance
+4,1986,The Marriage Deal,romance
+5,1979,Fever,romance
+5,2023,King of Pride,romance
+8,1982,Bought with His Name,romance
+6,1987,Taggart's Woman,romance
+4,1986,To Speak of Love,romance
+5,1988,Uncertain Destiny,romance
+13,1981,Falcon's Prey,romance
+17,2005,Dark Lover,romance
+14,2023,Powerless,romance
+14,2016,Broken,romance
+10,2022,Twisted Lies,romance
+4,1981,Confirmed bachelor,romance
+12,1981,Not Once But Twice,romance
+8,1988,Temporary Bride,romance
+4,1987,Out of Control,romance
+17,2020,Icebreaker,romance
+6,1988,Without Trust,romance
+6,1980,Betrayal in Bali,romance
+6,1986,A High Price to Pay,romance
+3,1980,Never Count Tomorrow,romance
+11,1982,Season of Mists,romance
+8,2006,Contra Su Voluntad,romance
+7,1983,No Alternative,romance
+6,1989,Lover's Touch,romance
+4,1987,Impossible Bargain,romance
+10,1992,Past Passion,romance
+4,1987,Bittersweet Passion,romance
+4,1987,Love in the Dark,romance
+7,1979,Twist of Fate,romance
+12,1988,When Two Paths Meet,romance
+7,1989,Beyond Compare,romance
+3,1969,Except My Love,romance
+7,1991,Perilous Refuge,romance
+5,1988,Comparative Strangers,romance
+4,1984,Fidelity,romance
+12,1974,Heaven Is Gentle,romance
+6,1979,One More River to Cross,romance
+4,1990,Stormy Surrender,romance
+5,1985,Fire with Fire,romance
+4,1980,The Other Woman,romance
+7,1987,Levelling the Score,romance
+3,1995,Never a Stranger,romance
+5,1981,Retribution,romance
+5,1983,The Guarded Heart,romance
+6,1992,Dearest Traitor,romance
+7,1989,Pattern of Deceit,romance
+11,1994,Passionate Scandal,romance
+4,1987,Substitute Lover,romance
+8,1990,Passport to Happiness,romance
+7,1982,Love's Duel,romance
+5,1992,Intangible Dream,romance
+1,1981,Second-Best Bride,romance
+8,2022,Things We Never Got Over,romance
+4,1980,Iceberg,romance
+5,1990,Spellbinding,romance
+4,1975,Temporary Wife,romance
+5,2023,Black Ties and White Lies,romance
+6,1991,The Dark Side of Desire,romance
+6,2021,The Spanish Love Deception,romance
+5,1989,Echoes of the Past,romance
+7,1975,The Garden of Dreams,romance
+6,2007,The Marriage Possession,romance
+7,1992,The Velvet Tiger,romance
+4,1982,Mansion for My Love,romance
+6,1996,Gold Ring of Betrayal,romance
+8,1989,A Reason for Being,romance
+7,1990,Hidden Heart,romance
+5,1991,Such Sweet Poison,romance
+3,1978,Wake the Sleeping Tiger,romance
+2,1980,Yours with Love,romance
+3,1970,Sweet Revenge,romance
+2,1989,Dangerous Obsession,romance
+5,1988,When the Loving Stopped,romance
+3,1987,Reluctant Wife,romance
+4,1986,Capable of Feeling,romance
+13,2011,Debt,history
+150,1926,The Story of Philosophy,history
+50,1980,A People's History of the United States,history
+1,1975,Ringkasan sejarat filsafat,history
+94,1734,The Rise and Fall of the Third Reich,history
+8,2009,Capitalist Realism,history
+37,1991,The great conversation,history
+1551,1900,The Art of War,history
+48,1975,Freedom at Midnight,history
+87,2011,Sapiens,history
+66,1962,The Age of Revolution,history
+23,1950,A history of the modern world,history
+33,2018,21 Lessons for the 21st Century,history
+18,1972,Bumi Manusia,history
+26,1968,The Lessons of History,history
+22,2005,Postwar,history
+49,1993,The Unfinished Nation,history
+44,1946,The discovery of India,history
+37,1969,Art,history
+19,2021,The Dawn of Everything,history
+6117,1200,Bible de Jérusalem,history
+46,1995,Art history,history
+15,1930,Letters from a father to his daughter,history
+110,1987,The Enduring Vision,history
+44,1999,Traditions & encounters,history
+8,2025,Everything Is Tuberculosis,history
+17,1994,An echo in the darkness,history
+48,1962,History of art,history
+15,1945,A History of Western Philosophy,history
+304,1929,A Room of One's Own,history
+39,2015,ההיסטוריה של המחר,history
+151,1892,La conquête du pain,history
+32,1830,Letters on demonology and witchcraft,history
+18,2015,The Silk Roads,history
+1,1998,Mga gunita ng himagsikan,history
+3,2008,The Palace of Illusions,history
+29,1656,The Mother Tongue,history
+139,1918,Der Untergang des Abendlandes,history
+27,1901,"History of Egypt, Chaldea, Syria, Babylonia, And Assyria",history
+8,1965,A history of India,history
+16,2015,SPQR,history
+12,1989,History of Africa,history
+13,2000,Islam,history
+4,1969,History of the Filipino People,history
+29,1994,Lies My Teacher Told Me,history
+47,1600,A Distant Mirror,history
+3,1990,Rizal without the overcoat,history
+35,1997,A Walk in the Woods,history
+461,1848,Manifest der Kommunistischen Partei,history
+67,1953,The worldly philosophers,history
+285,1494,Ἱστορίαι,history
+29,2010,The Emperor of All Maladies,history
+3,2020,The India Way,history
+4,1973,The world of William Penn,history
+121,1900,A Study of History,history
+33,1954,The Eagle of the Ninth. 1400 Grundwörter.,history
+10,1966,Tragedy and hope,history
+17,2008,The ascent of money,history
+26,1959,Sleep walkers,history
+44,1950,The story of art,history
+1029,1853,Twelve years a slave,history
+37,1942,What happened in history,history
+61,1997,"Guns, Germs, and Steel",history
+81,1919,The Outline of History,history
+1,1990,Documentary sources of Philippine history,history
+13,1971,The Destruction of black civilisation,history
+222,1776,History of the Decline and Fall of the Roman Empire Complete and Unabridged,history
+19,2017,Killers of the Flower Moon,history
+1,2016,The daily stoic,history
+61,1890,"The influence of sea power upon history, 1660-1783",history
+45,2000,America,history
+54,1858,"The Muqaddimah, an introduction to history",history
+21,2017,On Tyranny,history
+45,1998,America,history
+33,1944,The Great Transformation,history
+57,2003,A short history of nearly everything,history
+3,1938,Philippine history and government,history
+17,1980,"Ancient, Medieval, and Non-European Art",history
+10,1986,A history of Western architecture,history
+125,1991,Discovering Classical Music,history
+8,1965,A short history of chemistry,history
+38,1935,The Story of Civilization I,history
+13,2010,The Warmth of Other Suns,history
+66,1984,America,history
+13,1973,Anak Semua Bangsa,history
+13,2014,Siete breves lecciones de física,history
+3,2008,A history of ancient and early medieval India,history
+12,2004,Give Me Liberty!,history
+22,1981,After the fact,history
+10,1991,American Odyssey,history
+130,1840,La dame de Monsoreau,history
+24,1964,Tree and Leaf,history
+1,1984,Prehispanic source materials for the study of Philippine history,history
+115,1949,"Götter, Gräber und Gelehrte",history
+1,1962,Tragedy of Hyderabad,history
+17,2001,The Art of Seduction,history
+48,1971,Las venas abiertas de América Latina,history
+59,1927,Aspects of the novel,history
+52,1960,Before the Mayflower,history
+2,1931,The laws of human nature,history
+57,1987,Biology,science
+27,2010,Death's End (The Three-Body Problem Series Book 3),science
+22,1978,Roadside Picnic,science
+54,1950,The Foundation Trilogy,science
+30,1990,The Fall of Hyperion,science
+62,1953,The Caves of Steel,science
+27,1969,Nightfall,science
+31,2008,The Dark Forest (The Three-Body Problem Series Book 2),science
+53,1954,The Naked Sun,science
+6,1972,I Have No Mouth and I Must Scream,science
+57,2003,A short history of nearly everything,science
+34,2021,Project Hail Mary,science
+47,1981,God Emperor of Dune,science
+31,1974,The Mote in God's Eye,science
+13,1977,Lucifer's Hammer,science
+28,2002,Altered Carbon,science
+117,1968,2001,science
+62,1955,The End of Eternity,science
+46,1952,The Currents of Space,science
+47,1951,"The Stars, Like Dust",science
+83,1982,Microbiology,science
+18,1996,Endymion,science
+25,1982,Friday,science
+34,2017,Artemis,science
+563,0,The Invisible Man,science
+101,1969,Dune Messiah,science
+21,2014,"The Long Way to a Small, Angry Planet",science
+138,1950,The Martian Chronicles,science
+12,2004,Pandora's Star,science
+15,2017,Astrophysics for People in a Hurry,science
+24,1986,Burning Chrome,science
+12,2016,A Closed and Common Orbit,science
+43,1985,Chapterhouse Dune,science
+53,1998,The 48 Laws of Power,science
+42,1983,The Robots of Dawn,science
+41,1992,Snow Crash,science
+86,1961,Solaris,science
+50,1985,Contact,science
+37,1980,What If?,science
+25,1956,The Stars My Destination,science
+101,1951,Foundation,science
+4,2012,Destroy Me,science
+20,2006,Blindsight,science
+11,2014,Ancillary Sword,science
+17,2014,Brief Answers to the Big Questions,science
+48,1984,Heretics of Dune,science
+81,1953,Second Foundation,science
+10,1999,A Deepness in the Sky (Zones of Thought),science
+61,1959,Starship Troopers,science
+27,1985,Robots and Empire,science
+11,2007,The Last Colony,science
+24,1992,A Fire upon the Deep,science
+14,2015,Nemesis Games,science
+99,1950,"I, Robot",science
+35,1995,The Demon-Haunted World,science
+79,1980,Cosmos,science
+68,1969,Ubik,science
+87,2011,Sapiens,science
+29,1995,The Diamond Age,science
+31,1970,The Science Fiction Hall of Fame -- Volume One,science
+48,1986,Foundation and Earth,science
+219,1975,Principles of Anatomy and Physiology,science
+315,1918,The Gods of Mars,science
+25,1974,Kongres futurologiczny,science
+28,1990,The Difference Engine,science
+26,1743,Virtual light,science
+41,1982,"2010, odyssey two",science
+19,1980,The Number of the Beast,science
+10,1986,Shards of Honor,science
+46,2008,三体,science
+17,1990,Discrete Mathematics with Applications,science
+156,1965,Dune,science
+49,1972,The Gods Themselves,science
+37,1955,The Chrysalids,science
+102,1900,A Modern Utopia,science
+16,1990,Use of Weapons,science
+8,2019,Defy Me (Shatter Me),science
+11,2017,Why We Sleep,science
+38,1991,Xenocide,science
+34,2005,A Briefer History of Time,science
+18,1993,On Basilisk Station,science
+83,1945,Foundation and Empire,science
+15,1998,Minority Report,science
+19,1973,Protector,science
+15,2015,Aurora,science
+12,1997,Diaspora,science
+31,1971,Geography,science
+44,1988,Prelude to Foundation,science
+95,2008,International Review of Cell and Molecular Biology,science
+11,1996,"Works (Hitch Hiker's Guide to the Galaxy / Restaurant at the End of the Universe / Life, the Universe and Everything / So Long, and Thanks for All the Fish / Mostly Harmless / Young Zaphod Plays it Safe)",science
+26,1966,Rocannon's World,science
+20,1987,Dawn,science
+11,1996,The Ringworld throne,science
+4,2011,Shatter Me Complete Collection,science
+2190,1818,"Frankenstein; or, The Modern Prometheus",science
+23,1988,The player of games,science
+56,1954,I Am Legend,science
+723,1932,Brave New World,science
+75,2011,The Martian,science
+18,1972,Bumi Manusia,science

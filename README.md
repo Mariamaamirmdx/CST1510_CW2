@@ -20,3 +20,5 @@ python -m pytest
 
 ## AI use
 I used Claude to help write code, including the dashboard, Explore page, chatbot and tests.
+## More datasets
+Weather (Open-Meteo) and books (Open Library). Run: python fetch_extra.py
