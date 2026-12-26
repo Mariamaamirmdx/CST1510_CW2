@@ -1,37 +1,40 @@
 # World Countries App
 
-A Streamlit app to explore countries, weather and books, with login and an AI chatbot.
+A Streamlit web application for exploring, visualising and managing data about 249 countries, with weather and books dashboards. It is for students and travellers who want to filter data, update records in a SQLite database and ask a chatbot questions.
 
-Online: https://mariamaamirmdx-cst1510-cw2-main-vmpcv7.streamlit.app
+**Online:** https://mariamaamirmdx-cst1510-cw2-main-vmpcv7.streamlit.app
 
-## Install
+**Data:** countries from https://github.com/mledoze/countries (fetched by `fetch_data.py`), weather from Open-Meteo and books from Open Library (fetched by `fetch_extra.py`).
+
+## Run it
+
 ```
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+python fetch_data.py        # get the countries data
+python fetch_extra.py       # get the weather and books data
+python load_data.py         # put the countries in the database
+streamlit run main.py       # start the app
 ```
 
-## Run
-```
-python fetch_data.py
-python load_data.py
-python fetch_extra.py
-streamlit run main.py
-```
 Register first, then log in.
 
-## AI chatbot (optional)
-Copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and add your Groq key.
-Never upload the real key.
+To use AI in the chatbot, copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and put your key in it (never upload that file).
 
-## Structure
-- `main.py`: register and log in
-- `pages/`: the app pages
-- `app_model/`: database, users, chatbot, wishlist, AI
-- `DATA/`: CSV data files
+## What is in it
 
-## Tests
+| File | Job |
+|---|---|
+| `fetch_data.py`, `fetch_extra.py` | get the data |
+| `load_data.py` | copies the countries into the database |
+| `main.py`, `pages/` | the Streamlit app |
+| `app_model/` | database, users, data, login, wishlist, chatbot, AI |
+| `test_*.py` | 13 tests |
+
+## Test it
+
 ```
 python -m pytest
 ```
-13 tests: chatbot, wishlist and AI helper.
+
 ## AI use
-I used AI to help  fix  my code, and to help me  structure my report."
+i used ai to teach me and fix some of my errors and fix spelling error also to structure my report
